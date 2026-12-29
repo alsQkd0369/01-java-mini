@@ -26,9 +26,9 @@ public class ScannerSolve {
         int engScore = scanner.nextInt();
 
         int sum = korScore + engScore;
-        double avg = (korScore + engScore) / 2.0;
+        double avg = sum / 2.0;
 
-        System.out.printf("입력 결과 - 이름: %s, 총점:%d, 평균:%.1f", name, sum, avg);
+        System.out.printf("%s님의 총점: %d, 평균: %.1f", name, sum, avg);
 
         scanner.close();
     }
