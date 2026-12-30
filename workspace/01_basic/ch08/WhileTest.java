@@ -1,0 +1,41 @@
+package ch08;
+
+public class WhileTest {
+    static void main(String[] args) {
+
+        // 1부터 5까지의 합계를 구하시오.
+        int i = 1; // 시작 숫자
+        int num = 5; // 마지막 숫자
+        int sum = 0; // 합계
+
+        // 반복문 없이 구현
+/*        sum = sum + i;
+        System.out.println("i: " + i + ", sum: " + sum);
+        i++;
+        sum = sum + i;
+        System.out.println("i: " + i + ", sum: " + sum);
+        i++;
+        sum = sum + i;
+        System.out.println("i: " + i + ", sum: " + sum);
+        i++;
+        sum = sum + i;
+        System.out.println("i: " + i + ", sum: " + sum);
+        i++;
+        sum = sum + i;
+        System.out.println("i: " + i + ", sum: " + sum);
+        i++;
+
+        System.out.println( "1부터 " + num + "까지의 합계: " + sum);
+*/
+
+        //while로 구현
+        while(i <= num) {
+            sum = sum + i;
+            System.out.println("i: " + i + ", sum: " + sum);
+            i++;
+        }
+
+        System.out.println( "1부터 " + num + "까지의 합계: " + sum);
+
+    }
+}
